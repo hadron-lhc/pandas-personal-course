@@ -62,5 +62,38 @@ df_3 = pd.DataFrame(
     }
 )
 
+clientes = pd.DataFrame(
+    {
+        "id": [1, 2, 3, 4, 5],
+        "nombre": ["Ana", "Luis", "Sara", "Pedro", "Marta"],
+        "ciudad": ["Madrid", "BA", "Lima", "Madrid", "Lima"],
+        "fecha_registro": [
+            "2020-03-15",
+            "2021-07-22",
+            "2019-11-05",
+            "2022-01-10",
+            "2020-08-30",
+        ],
+    }
+)
+
+ordenes = pd.DataFrame(
+    {
+        "id_orden": [101, 102, 103, 104, 105, 106, 107],
+        "id_cliente": [1, 1, 2, 3, 3, 5, 9],
+        "producto": ["A", "B", "A", "C", "A", "B", "C"],
+        "monto": [100, 250, 180, 90, 210, 300, 150],
+        "fecha_orden": [
+            "2021-06-01",
+            "2021-08-15",
+            "2022-03-10",
+            "2020-12-05",
+            "2021-09-18",
+            "2022-05-22",
+            "2021-11-30",
+        ],
+    }
+)
+
 if __name__ == "__main__":
     pass
